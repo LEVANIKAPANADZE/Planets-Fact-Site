@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # 🪐 Planet Facts Site
 
@@ -18,6 +18,37 @@ An interactive, responsive website that lets you discover the planets, explore t
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 </div>
+
+---
+
+## 📸 Screenshots
+
+<table>
+<tr>
+<td align="center"><strong>Desktop</strong></td>
+<td align="center"><strong>Mobile</strong></td>
+</tr>
+<tr>
+<td align="center">
+<img src="./ScreenShots/Desktop.png" width="420" alt="Desktop preview" />
+</td>
+<td align="center">
+<img src="./ScreenShots/Mobile.png" width="145" alt="Mobile preview" />
+</td>
+</tr>
+<tr>
+<td align="center"><strong>Tablet — Mars</strong></td>
+<td align="center"><strong>Tablet — Uranus</strong></td>
+</tr>
+<tr>
+<td align="center">
+<img src="./ScreenShots/Tablet-Mars.png" width="280" alt="Tablet Mars preview" />
+</td>
+<td align="center">
+<img src="./ScreenShots/Tablet-Uranus.png" width="280" alt="Tablet Uranus preview" />
+</td>
+</tr>
+</table>
 
 ---
 
